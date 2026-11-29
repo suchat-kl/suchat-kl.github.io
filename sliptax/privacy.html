@@ -50,7 +50,7 @@
 
   <section class="doc" id="th" lang="th">
     <h2>นโยบายความเป็นส่วนตัว</h2>
-    <p class="meta">มีผลตั้งแต่วันที่ 28 ตุลาคม 2569 (2026)</p>
+    <p class="meta">มีผลตั้งแต่วันที่ 29 พฤศจิกายน 2569 (2026)</p>
     <p>กรมทางหลวง กระทรวงคมนาคม ("กรมฯ") เป็นผู้ให้บริการระบบสลิปเงินเดือนและหนังสือรับรองภาษี ทั้งเว็บไซต์
       <a href="https://inf.doh.go.th/sliptax/">https://inf.doh.go.th/sliptax/</a> และแอป Android "slipTaxDOH"
       (รวมเรียกว่า "บริการ") นโยบายนี้อธิบายว่าบริการเก็บ ใช้ และดูแลข้อมูลส่วนบุคคลของผู้ใช้อย่างไร
@@ -73,6 +73,9 @@
         การสแกนทำในอุปกรณ์ของผู้ใช้ทั้งหมด ระบบเก็บเพียงกุญแจสาธารณะและชื่ออุปกรณ์ที่ผู้ใช้ตั้ง</li>
       <li><strong>บันทึกการใช้งาน:</strong> เวลาเข้าสู่ระบบ ช่องทางที่ใช้ (เว็บ/แอป) จำนวนครั้งที่เข้าสู่ระบบไม่สำเร็จ
         และบันทึกการออกรายงาน (เลขประจำตัวประชาชน วันที่ และเวลา) เพื่อความปลอดภัยและสถิติการใช้งาน</li>
+      <li><strong>ผู้ช่วยถาม-ตอบ (แชต):</strong> ข้อความคำถามที่ผู้ใช้พิมพ์ใช้เพื่อหาคำตอบเท่านั้น
+        ระบบไม่บันทึกข้อความคำถามและคำตอบไว้ที่เครื่องแม่ข่าย การยอมรับข้อความแจ้งก่อนใช้จำไว้ในอุปกรณ์หรือเบราว์เซอร์ของผู้ใช้
+        กรุณาอย่าพิมพ์เลขประจำตัวประชาชน วันเกิด หรือรหัสผ่านลงในช่องคำถาม</li>
     </ul>
 
     <h3>3. วัตถุประสงค์ในการใช้ข้อมูล</h3>
@@ -81,6 +84,8 @@
       <li>แสดงข้อมูลสลิปเงินเดือน กราฟรายรับ-รายจ่าย และสร้างไฟล์ PDF สลิปเงินเดือนและหนังสือรับรองภาษี</li>
       <li>รักษาความปลอดภัยของบัญชี เช่น ล็อกบัญชีเมื่อกรอกรหัสผิดหลายครั้ง และแสดงเวลาใช้งานล่าสุด</li>
       <li>จัดทำสถิติการใช้งานแบบรวม (เช่น จำนวนผู้ลงทะเบียน จำนวนการดาวน์โหลด) ซึ่งไม่ระบุตัวบุคคล</li>
+      <li>ตอบคำถามของผู้ใช้เกี่ยวกับสลิปเงินเดือนและภาษีของตนเองผ่านผู้ช่วยแชต ผู้ใช้ต้องกดยอมรับก่อนใช้
+        หากไม่ยอมรับยังใช้เมนูอื่นได้ตามปกติ</li>
     </ul>
     <p>บริการ<strong>ไม่มีโฆษณา ไม่ใช้เครื่องมือติดตามหรือวิเคราะห์ของบุคคลภายนอก</strong>
       ไม่ขายข้อมูล และไม่ใช้ข้อมูลตำแหน่งที่ตั้ง รายชื่อติดต่อ กล้อง หรือรูปภาพในเครื่อง</p>
@@ -100,6 +105,9 @@
       <li>บนแอป token การเข้าสู่ระบบเก็บในพื้นที่เข้ารหัสของอุปกรณ์ ไฟล์ PDF ที่ดาวน์โหลดเก็บในพื้นที่ของแอป
         ผู้ใช้เลือกแชร์ไฟล์เองได้</li>
       <li>ข้อมูลบัญชีเก็บไว้ตลอดระยะเวลาที่ผู้ใช้ยังมีสิทธิ์ใช้บริการ ข้อมูลสลิปและภาษีเก็บตามระยะเวลาที่ระเบียบราชการกำหนด</li>
+      <li>คำถามบางข้อที่ระบบจับความหมายเองไม่ได้ จะให้โปรแกรม AI บนเครื่องแม่ข่ายของกรมฯ ช่วยแยกประเภทคำถาม
+        AI ได้รับเฉพาะข้อความคำถาม ไม่ได้รับข้อมูลบัญชี เงินเดือน หรือภาษี ตัวเลขในคำตอบคำนวณจากข้อมูลของบัญชีที่เข้าสู่ระบบ
+        โดยไม่ผ่าน AI และไม่ส่งข้อความคำถามไปยังบริการ AI ภายนอก</li>
     </ul>
 
     <h3>6. สิทธิของผู้ใช้และการลบบัญชี</h3>
@@ -107,6 +115,7 @@
       ผู้ใช้เปลี่ยนรหัสผ่าน ปิด 2FA และลบ passkey / อุปกรณ์ที่ลงทะเบียนได้เองในเมนูบัญชีผู้ใช้
       การขอลบบัญชีให้ติดต่อกรมฯ ตามช่องทางในข้อ 8 โดยระบุชื่อผู้ใช้ เมื่อลบบัญชีแล้วข้อมูลบัญชี 2FA และกุญแจอุปกรณ์จะถูกลบ
       ส่วนข้อมูลเงินเดือนและภาษีเป็นเอกสารราชการที่กรมฯ ต้องเก็บตามกฎหมาย</p>
+    <p>ผู้ใช้ถอนความยินยอมการใช้ผู้ช่วยได้ทุกเมื่อจากปุ่มรูปโล่ที่หัวหน้าต่างแชต</p>
 
     <h3>7. การเปลี่ยนแปลงนโยบาย</h3>
     <p>กรมฯ อาจปรับปรุงนโยบายนี้ และจะแสดงฉบับล่าสุดพร้อมวันที่มีผลที่หน้านี้</p>
@@ -120,7 +129,7 @@
 
   <section class="doc" id="en" lang="en">
     <h2>Privacy Policy</h2>
-    <p class="meta">Effective date: 28 October 2026</p>
+    <p class="meta">Effective date: 29 November 2026</p>
     <p>The Department of Highways, Ministry of Transport, Thailand ("the Department") operates the Salary Slip and Tax
       Certificate System, available at <a href="https://inf.doh.go.th/sliptax/">https://inf.doh.go.th/sliptax/</a>
       and through the Android app "slipTaxDOH" (together, "the Service"). This policy explains how the Service collects,
@@ -146,6 +155,9 @@
         by the user.</li>
       <li><strong>Usage records:</strong> sign-in times, channel (web or app), failed sign-in count, and report download
         records (national ID number, date and time), for security and usage statistics.</li>
+      <li><strong>Chat assistant:</strong> questions typed by the user are used only to produce an answer. The server does
+        not store question or answer text. Acceptance of the notice shown before first use is remembered on the user's
+        device or browser. Please do not type your national ID number, date of birth or password into the question box.</li>
     </ul>
 
     <h3>3. How we use data</h3>
@@ -154,6 +166,8 @@
       <li>To display salary slip data and income/expense charts, and to generate salary slip and tax certificate PDFs.</li>
       <li>To protect accounts, e.g. locking an account after repeated wrong passwords and showing the last sign-in time.</li>
       <li>To produce aggregate, non-identifying usage statistics (e.g. number of registered users and downloads).</li>
+      <li>To answer users' questions about their own salary slips and tax data through the chat assistant. Users must
+        accept the notice before using it; those who decline can still use all other features.</li>
     </ul>
     <p>The Service has <strong>no advertising and no third-party tracking or analytics</strong>, does not sell data, and
       does not access location, contacts, camera or photos on the device.</p>
@@ -176,6 +190,10 @@
         own storage, and the user decides whether to share them.</li>
       <li>Account data is kept while the user remains entitled to the Service. Salary and tax data are kept for the period
         required by government regulations.</li>
+      <li>When the system cannot interpret a question by itself, AI software running on the Department's servers
+        classifies the type of question. The AI receives only the question text, never account, salary or tax data.
+        Figures in answers are calculated from the signed-in account's data without the AI. Question text is not sent
+        to any external AI service.</li>
     </ul>
 
     <h3>6. Your rights and account deletion</h3>
@@ -184,6 +202,8 @@
       the account menu. To request account deletion, contact the Department (section 8) with your username. Deleting the
       account removes account data, two-step verification settings and device keys; salary and tax records are official
       records the Department must retain by law.</p>
+    <p>Users may withdraw their consent to the chat assistant at any time using the shield button at the top of the
+      chat window.</p>
 
     <h3>7. Changes</h3>
     <p>The Department may update this policy. The latest version and its effective date are always shown on this page.</p>
