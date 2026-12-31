@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>นโยบายความเป็นส่วนตัว / Privacy Policy — FixWise</title>
 <style>
-  :root { --fg:#1d2433; --muted:#5a6475; --line:#e3e7ee; --accent:#1565c0; --bg:#fff; }
-  @media (prefers-color-scheme: dark) { :root { --fg:#e8ecf3; --muted:#a7b0bf; --line:#2c3443; --accent:#8fc4ec; --bg:#111820; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 "Sarabun","Noto Sans Thai",system-ui,sans-serif; }
+  :root { --fg:#1d2433; --muted:#5a6475; --line:#e3e7ee; --accent:#1565c0; --bg:#fff; --warn:#fff0cc; --warnfg:#4a3000; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8ecf3; --muted:#a7b0bf; --line:#2c3443; --accent:#8fc4ec; --bg:#111820; --warn:#3d3010; --warnfg:#ffe6a8; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 "Sarabun","Noto Sans Thai",system-ui,sans-serif; overflow-wrap:break-word; }
   main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
-  h1 { font-size:1.7rem; margin:0 0 4px; } h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--accent); }
-  a { color:var(--accent); } .meta { color:var(--muted); margin-bottom:24px; }
+  h1 { font-size:1.7rem; line-height:1.4; margin:0 0 4px; } h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--accent); }
+  a { color:var(--accent); } .meta { color:var(--muted); margin-bottom:24px; } hr { border:0; border-top:1px solid var(--line); margin:48px 0; }
   .wrap { overflow-x:auto; } table { border-collapse:collapse; width:100%; } td, th { border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; }
+  .btn { display:inline-block; background:#1565c0; color:#fff; border-radius:8px; padding:10px 20px; text-decoration:none; font-weight:600; }
 </style>
 </head>
 <body>
@@ -19,37 +20,95 @@
 <p><a href="#en">English</a></p>
 <h1>นโยบายความเป็นส่วนตัว</h1>
 <div class="meta">แอป FixWise แจ้งซ่อม (th.banceum.suchat.fixwise) · มีผลตั้งแต่ 31 ธันวาคม 2569 · ผู้พัฒนา: Suchat Klamphimai · ติดต่อ: suchat.msit04@gmail.com</div>
-<p>แอปนี้ช่วยแจ้งซ่อม ติดตามงาน และเก็บวิธีแก้ปัญหา แอปไม่มีบัญชีผู้ใช้และไม่มี server ของผู้พัฒนา <b>ผู้พัฒนาไม่ได้รับและเปิดดูข้อมูลที่คุณบันทึกไม่ได้</b> ข้อมูลที่ออกจากเครื่องโดยอัตโนมัติมีเฉพาะที่บริการโฆษณาของ Google ในข้อ 3 เก็บ</p>
-<h2>1. ข้อมูลที่เก็บในเครื่อง</h2>
+<p>FixWise ใช้ได้สองแบบ และเก็บข้อมูลต่างกัน</p>
+<ul>
+<li><b>ใช้คนเดียวในเครื่อง</b> ไม่ต้องมีบัญชี ใบงานและรูปอยู่ในเครื่องของคุณ ผู้พัฒนาไม่ได้รับ</li>
+<li><b>ใช้ร่วมกับหน่วยงาน</b> มีบัญชี ใบงานและรูปของหน่วยงานเก็บบนระบบออนไลน์ที่สิงคโปร์ เพื่อให้คนในหน่วยงานเห็นงานเดียวกัน</li>
+</ul>
+<p>รุ่น 1 มีเฉพาะแบบแรก ข้อมูลในเครื่องไม่ถูกส่งขึ้นระบบออนไลน์เอง เว้นแต่ผู้ดูแลของหน่วยงานเลือกนำเข้า</p>
+
+<h2>1. ใช้คนเดียวในเครื่อง</h2>
 <div class="wrap"><table>
 <tr><th>ข้อมูล</th><th>รายละเอียด</th></tr>
 <tr><td>ใบงานซ่อม</td><td>อาการ รายละเอียด สถานที่ ชื่อและเบอร์โทรผู้แจ้ง ผู้รับผิดชอบ สถานะ สาเหตุ วิธีแก้ อะไหล่ และค่าใช้จ่าย</td></tr>
-<tr><td>รูปภาพ</td><td>รูปที่ผู้ใช้ถ่ายหรือเลือกเอง แอปย่อรูปและไม่เก็บข้อมูลแฝง เช่น พิกัดที่ถ่าย</td></tr>
+<tr><td>รูปภาพ</td><td>รูปที่คุณถ่ายหรือเลือกเอง แอปย่อรูปและไม่เก็บข้อมูลแฝง เช่น พิกัดที่ถ่าย</td></tr>
 <tr><td>อุปกรณ์และแผน</td><td>ชื่อ รหัส สถานที่ วันหมดประกัน และรอบบำรุงรักษา</td></tr>
 <tr><td>การตั้งค่า</td><td>ชื่อหน่วยงาน ชื่อและเบอร์โทรผู้แจ้ง หมวด ภาษา สี และเวลาเตือน</td></tr>
 </table></div>
-<p>ข้อมูลเหล่านี้อยู่จนกว่าผู้ใช้จะลบ แอปปิดการสำรองข้อมูลอัตโนมัติของ Android จึงไม่ถูกคัดลอกขึ้นระบบคลาวด์เอง ถ้าคุณบันทึกชื่อ เบอร์โทร หรือรูปของผู้อื่น ควรแจ้งให้เจ้าของข้อมูลทราบ</p>
-<h2>2. ข้อมูลที่ผู้ใช้ส่งออกเอง</h2>
-<p>ใบงาน PDF ไฟล์ CSV และไฟล์สำรอง ถูกส่งหรือบันทึกไปยังที่ที่ผู้ใช้เลือกเท่านั้น ไฟล์อาจมีชื่อ เบอร์โทร และรูป <b>ไม่ได้เข้ารหัส</b> และไม่ถูกลบตามแอป จึงควรเก็บในที่ปลอดภัย</p>
-<h2>3. โฆษณา (Google AdMob)</h2>
+<p>ข้อมูลอยู่จนกว่าคุณจะลบ แอปปิดการสำรองข้อมูลอัตโนมัติของ Android จึงไม่ถูกคัดลอกขึ้นคลาวด์เอง</p>
+
+<h2>2. ใช้ร่วมกับหน่วยงาน</h2>
+<div class="wrap"><table>
+<tr><th>ข้อมูลที่เก็บบนระบบออนไลน์</th><th>ใช้ทำอะไร</th></tr>
+<tr><td>ชื่อหน่วยงาน ชื่อผู้ใช้ ชื่อที่แสดง สิทธิ์ และเวลาที่เข้าระบบล่าสุด</td><td>เข้าระบบ จัดการบัญชี และบอกว่าใครแจ้งหรือซ่อมงาน</td></tr>
+<tr><td>เบอร์โทร (ไม่บังคับ)</td><td>ให้คนที่ทำงานใบนั้นติดต่อผู้แจ้งได้</td></tr>
+<tr><td>รหัสผ่าน รหัสกู้คืน และรหัสการเข้าระบบ</td><td>ยืนยันตัวตน ระบบเก็บเฉพาะค่าที่แปลงทางเดียว จึงอ่านรหัสตัวจริงไม่ได้</td></tr>
+<tr><td>ใบงาน อุปกรณ์ แผน วิธีแก้ ประวัติขั้นตอน และข้อความที่พิมพ์</td><td>แจ้ง ติดตาม และค้นวิธีแก้ร่วมกัน</td></tr>
+<tr><td>รูปภาพที่แนบกับงานหรืออุปกรณ์</td><td>แสดงให้คนในหน่วยงานดู ไม่มีพิกัดที่ถ่ายติดไป</td></tr>
+<tr><td>บันทึกการจัดการ เช่น เปลี่ยนสิทธิ์หรือลบงาน</td><td>ตรวจสอบย้อนหลังและความปลอดภัย</td></tr>
+<tr><td>IP address</td><td>จำกัดการลองรหัสผ่านถี่เกินไป โดยเก็บในหน่วยความจำชั่วคราวเท่านั้น และอยู่ในบันทึกการรับส่งรูปของผู้ให้บริการ</td></tr>
+</table></div>
+<p><b>ใครเห็นข้อมูลได้</b></p>
+<ul>
+<li>ผู้แจ้งเห็นงานของตัวเอง และวิธีแก้พร้อมรูปของงานที่ซ่อมเสร็จในหน่วยงาน โดยแอปไม่แสดงชื่อและเบอร์ของผู้แจ้ง เว้นแต่มีคนพิมพ์ไว้ในข้อความ</li>
+<li>ช่าง หัวหน้า และผู้ดูแลเห็นใบงานทั้งหมดของหน่วยงาน รวมชื่อและเบอร์ของผู้แจ้ง ผู้ดูแลเห็นรายชื่อผู้ใช้ทั้งหมด</li>
+<li>หน่วยงานอื่นไม่เห็นข้อมูลของหน่วยงานคุณ</li>
+<li>ผู้พัฒนาซึ่งดูแลระบบเปิดฐานข้อมูลได้ในทางเทคนิค และใช้เฉพาะเพื่อดูแลระบบ แก้ปัญหา รักษาความปลอดภัย และทำตามคำขอของคุณ ผู้พัฒนาไม่ขายข้อมูลและไม่ใช้เพื่อโฆษณา</li>
+</ul>
+<p><b>เก็บที่ไหน</b> ฐานข้อมูลและรูปอยู่กับ Neon ผู้ให้บริการระบบที่ผู้พัฒนาเลือกใช้ ที่ศูนย์ข้อมูลในสิงคโปร์ ข้อมูลของผู้ใช้ในไทยและประเทศอื่นจึงถูกส่งไปเก็บที่สิงคโปร์ ดู <a href="https://neon.com/privacy-policy">นโยบายความเป็นส่วนตัวของ Neon</a></p>
+<p>เมื่อเข้าระบบอยู่ แอปเก็บสำเนาใบงานและรูปของหน่วยงานในเครื่องเพื่อให้เปิดดูได้ตอนไม่มีเน็ต และตรวจงานใหม่เป็นระยะเพื่อแจ้งเตือน ซึ่งปิดได้ที่หน้า หน่วยงานของฉัน การออกจากระบบลบสำเนานี้</p>
+<p>ถ้าคุณบันทึกชื่อ เบอร์โทร หรือรูปของผู้อื่น ควรแจ้งให้เจ้าของข้อมูลทราบ</p>
+
+<h2>3. เก็บนานเท่าไร</h2>
+<div class="wrap"><table>
+<tr><th>ข้อมูล</th><th>ระยะเวลา</th></tr>
+<tr><td>บัญชี ใบงาน อุปกรณ์ และประวัติ</td><td>จนกว่าจะลบบัญชี ลบรายการนั้น หรือลบหน่วยงาน</td></tr>
+<tr><td>รูปของงานที่ปิดหรือยกเลิกแล้ว</td><td>6 เดือนหลังปิดงาน แล้วลบอัตโนมัติ ผู้ดูแลเปลี่ยนเป็น 1–120 เดือนหรือไม่ลบก็ได้ รูปที่ปักหมุดและรูปอุปกรณ์ไม่ลบอัตโนมัติ</td></tr>
+<tr><td>การเข้าระบบ</td><td>หมดอายุใน 90 วัน</td></tr>
+<tr><td>ไฟล์รูปที่ถูกลบแล้ว</td><td>เปิดดูในแอปไม่ได้ทันที ไฟล์จริงถูกลบในรอบกลางคืน ปกติภายใน 1–2 วัน</td></tr>
+<tr><td>ประวัติของฐานข้อมูลสำหรับกู้ระบบ</td><td>6 ชั่วโมงหลังลบ</td></tr>
+<tr><td>บันทึกการรับส่งรูปและการทำงานของระบบ มี IP address เวลา และชื่อไฟล์แบบสุ่ม ไม่มีตัวรูป</td><td>30 วัน</td></tr>
+</table></div>
+
+<h2>4. ไฟล์ที่คุณส่งออกเอง</h2>
+<p>ใบงาน PDF ไฟล์ CSV ไฟล์ ZIP ของรูป และไฟล์สำรอง ถูกส่งหรือบันทึกไปยังที่ที่คุณเลือกเท่านั้น ไฟล์อาจมีชื่อ เบอร์โทร และรูป <b>ไม่ได้เข้ารหัส</b> และไม่ถูกลบตามแอปหรือบัญชี</p>
+
+<h2>5. โฆษณา (Google AdMob)</h2>
 <p>แอปแสดงโฆษณาในหน้าหลัก และบางครั้งแสดงเต็มจอเมื่อเปิดแดชบอร์ด โดยจำกัดเนื้อหาเป็นระดับ G Google เก็บและอาจแบ่งปันข้อมูลต่อไปนี้เพื่อการโฆษณา วิเคราะห์ และป้องกันการทุจริต</p>
 <ul><li>IP address ซึ่งใช้ประมาณตำแหน่งคร่าว ๆ ได้</li><li>รหัสโฆษณาและรหัสอื่นของอุปกรณ์</li><li>การโต้ตอบกับแอปและโฆษณา</li><li>ข้อมูลวินิจฉัย เช่น บันทึกการขัดข้อง</li></ul>
-<p>แอปไม่ส่งใบงาน รูป ชื่อ หรือเบอร์โทรให้ AdMob รีเซ็ตหรือลบรหัสโฆษณาได้ในการตั้งค่าของ Android ในพื้นที่ที่กฎหมายกำหนด แอปจะขอความยินยอมก่อนแสดงโฆษณา และเปลี่ยนตัวเลือกได้ในหน้าตั้งค่า ดูเพิ่มเติม: <a href="https://policies.google.com/technologies/partner-sites">Google ใช้ข้อมูลจากแอปที่ใช้บริการของ Google อย่างไร</a> · <a href="https://policies.google.com/privacy">นโยบายความเป็นส่วนตัวของ Google</a></p>
-<h2>4. สิทธิ์ที่แอปใช้</h2>
-<ul><li><b>การแจ้งเตือน</b>: เตือนงานครบกำหนดและแผนบำรุงรักษา เมื่อผู้ใช้เปิดใช้</li><li><b>ทำงานหลังเปิดเครื่อง</b>: ให้การเตือนและแผนทำงานต่อหลังรีสตาร์ต</li><li><b>อินเทอร์เน็ตและรหัสโฆษณา</b>: ใช้โหลดโฆษณาในข้อ 3</li></ul>
-<p>แอปไม่ขอสิทธิ์กล้อง ตำแหน่ง หรือสิทธิ์อ่านรูปทั้งเครื่อง การถ่ายรูปใช้แอปกล้องของเครื่อง และแอปได้รับเฉพาะรูปที่ผู้ใช้ถ่ายหรือเลือก</p>
-<h2>5. ความปลอดภัยและการลบข้อมูล</h2>
-<ul><li>ข้อมูลอยู่ในพื้นที่เฉพาะของแอป ซึ่งแอปอื่นเปิดอ่านไม่ได้ตามการป้องกันของ Android ควรตั้งรหัสล็อกหน้าจอของเครื่องด้วย</li><li>ลบทีละใบงานได้ในหน้าใบงาน หรือลบทั้งหมดที่ ตั้งค่า → ลบข้อมูลทั้งหมด การถอนแอปลบข้อมูลในเครื่องด้วย</li><li>ลบแล้วผู้พัฒนากู้คืนให้ไม่ได้ เพราะไม่มีสำเนา ไฟล์ที่ส่งออกไว้ผู้ใช้ต้องลบเอง</li><li>ข้อมูลที่ Google เก็บตามข้อ 3 เป็นไปตามนโยบายของ Google</li></ul>
-<h2>6. ผู้ใช้แอป</h2>
+<p>แอปไม่ส่งบัญชี ใบงาน รูป ชื่อ หรือเบอร์โทรให้ AdMob รีเซ็ตหรือลบรหัสโฆษณาได้ในการตั้งค่าของ Android ในพื้นที่ที่กฎหมายกำหนด แอปจะขอความยินยอมก่อนแสดงโฆษณา และเปลี่ยนตัวเลือกได้ในหน้าตั้งค่า ดูเพิ่มเติม: <a href="https://policies.google.com/technologies/partner-sites">Google ใช้ข้อมูลจากแอปที่ใช้บริการของ Google อย่างไร</a> · <a href="https://policies.google.com/privacy">นโยบายความเป็นส่วนตัวของ Google</a></p>
+
+<h2>6. สิทธิ์ที่แอปใช้</h2>
+<ul><li><b>การแจ้งเตือน</b>: เตือนงานครบกำหนด แผนบำรุงรักษา และงานของหน่วยงาน เมื่อคุณเปิดใช้</li><li><b>ทำงานหลังเปิดเครื่อง</b>: ให้การเตือนทำงานต่อหลังรีสตาร์ต</li><li><b>อินเทอร์เน็ต</b>: รับส่งงานของหน่วยงาน และโหลดโฆษณา</li><li><b>รหัสโฆษณา</b>: ใช้กับโฆษณาในข้อ 5</li></ul>
+<p>แอปไม่ขอสิทธิ์กล้อง ตำแหน่ง หรือสิทธิ์อ่านรูปทั้งเครื่อง การถ่ายรูปใช้แอปกล้องของเครื่อง และแอปได้รับเฉพาะรูปที่คุณถ่ายหรือเลือก</p>
+
+<h2>7. ความปลอดภัย</h2>
+<ul><li>การรับส่งกับระบบออนไลน์เข้ารหัสด้วย HTTPS</li><li>ทุกคำขอตรวจสิทธิ์จากระบบ และฐานข้อมูลกั้นข้อมูลของแต่ละหน่วยงานแยกกัน</li><li>รูปเปิดได้ด้วยลิงก์ที่หมดอายุใน 15 นาทีเท่านั้น</li><li>ข้อมูลในเครื่องอยู่ในพื้นที่เฉพาะของแอป ควรตั้งรหัสล็อกหน้าจอด้วย</li></ul>
+
+<h2>8. สิทธิ์ของคุณและการลบข้อมูล</h2>
+<ul>
+<li><b>ข้อมูลในเครื่อง</b>: ลบทีละใบงาน หรือที่ ตั้งค่า → ลบข้อมูลทั้งหมด การถอนแอปลบข้อมูลในเครื่องด้วย</li>
+<li><b>บัญชี</b>: ลบเองในแอป หรือขอผ่านเว็บเมื่อไม่มีแอปแล้ว ดูขั้นตอนและสิ่งที่ลบหรือไม่ลบที่ <a href="delete-account.html">หน้าขอลบบัญชี</a></li>
+<li><b>ข้อมูลในใบงานของหน่วยงาน</b>: ขอดู แก้ไข หรือลบ ให้ติดต่อผู้ดูแลของหน่วยงานก่อน เพราะหน่วยงานเป็นผู้กำหนดว่าจะบันทึกและเก็บอะไร ถ้าติดต่อไม่ได้ ส่งอีเมลถึงผู้พัฒนา</li>
+<li><b>ข้อมูลที่ Google เก็บ</b>ตามข้อ 5 เป็นไปตามนโยบายของ Google</li>
+</ul>
+
+<h2>9. ผู้ใช้แอป</h2>
 <p>แอปนี้สำหรับผู้ใช้อายุ 18 ปีขึ้นไป ไม่ได้ออกแบบให้เด็กใช้</p>
-<h2>7. การเปลี่ยนแปลงและการติดต่อ</h2>
+<h2>10. การเปลี่ยนแปลงและการติดต่อ</h2>
 <p>หากมีการเปลี่ยนแปลง จะแก้ไขหน้านี้และวันที่มีผลด้านบน สอบถามได้ที่ Suchat Klamphimai · suchat.msit04@gmail.com</p>
 <hr>
 <div lang="en" id="en">
 <h1>Privacy Policy</h1>
 <div class="meta">FixWise (th.banceum.suchat.fixwise) · Effective 31 December 2026 · Developer: Suchat Klamphimai · Contact: suchat.msit04@gmail.com</div>
-<p>FixWise helps you report repairs, track the work and keep the fixes. It has no user accounts and no developer server. <b>The developer does not receive and cannot see what you record.</b> The only data that leaves your device automatically is the data collected by Google's advertising service, described in section 3.</p>
-<h2>1. Data stored on your device</h2>
+<p>FixWise can be used in two ways, and each handles data differently.</p>
+<ul>
+<li><b>On your own device.</b> No account. Your jobs and photos stay on the device and the developer does not receive them.</li>
+<li><b>With an organisation.</b> You have an account. The organisation's jobs and photos are stored online in Singapore so its members can work on the same jobs.</li>
+</ul>
+<p>Version 1 only works the first way. Data on your device is not uploaded by itself. It goes online only if an organisation's admin chooses to import it.</p>
+
+<h2>1. Using the app on your own device</h2>
 <div class="wrap"><table>
 <tr><th>Data</th><th>Details</th></tr>
 <tr><td>Repair jobs</td><td>Problem, details, location, reporter name and phone, person in charge, status, cause, fix, parts and cost</td></tr>
@@ -57,21 +116,67 @@
 <tr><td>Equipment and plans</td><td>Name, code, location, warranty date and maintenance interval</td></tr>
 <tr><td>Settings</td><td>Organisation, reporter name and phone, categories, language, colour and reminder time</td></tr>
 </table></div>
-<p>This data stays until you delete it. Android automatic backup is turned off, so it is not copied to the cloud by itself. If you record other people's names, phone numbers or photos, please let them know.</p>
-<h2>2. Files you share or export</h2>
-<p>PDF job sheets, CSV files and backups go only where you send or save them. They may contain names, phone numbers and photos, are <b>not encrypted</b>, and are not removed with the app. Keep them somewhere safe.</p>
-<h2>3. Advertising (Google AdMob)</h2>
+<p>This data stays until you delete it. Android automatic backup is turned off, so it is not copied to the cloud by itself.</p>
+
+<h2>2. Using the app with an organisation</h2>
+<div class="wrap"><table>
+<tr><th>Data stored online</th><th>Why</th></tr>
+<tr><td>Organisation name, username, display name, role and last sign-in time</td><td>Sign-in, account management, and showing who reported or repaired a job</td></tr>
+<tr><td>Phone number (optional)</td><td>Lets the people working on a job contact the reporter</td></tr>
+<tr><td>Password, recovery code and sign-in token</td><td>Confirming who you are. Only one-way hashes are stored, so the originals cannot be read.</td></tr>
+<tr><td>Jobs, equipment, plans, fixes, status history and text you type</td><td>Reporting, tracking and finding fixes together</td></tr>
+<tr><td>Photos attached to jobs or equipment</td><td>Shown to members of the organisation. Location data is not included.</td></tr>
+<tr><td>Admin log, such as role changes and deleted jobs</td><td>Accountability and security</td></tr>
+<tr><td>IP address</td><td>Limits repeated password attempts, held only in temporary memory. It also appears in the hosting provider's photo transfer logs.</td></tr>
+</table></div>
+<p><b>Who can see it</b></p>
+<ul>
+<li>Reporters see their own jobs, and the fixes and photos from the organisation's completed jobs. The reporter's name and phone number are not shown unless someone typed them into the text.</li>
+<li>Technicians, leads and admins see all of the organisation's jobs, including reporters' names and phone numbers. Admins see the full user list.</li>
+<li>Other organisations cannot see your organisation's data.</li>
+<li>The developer runs the system and is technically able to open the database. This is done only to operate the service, fix problems, keep it secure and carry out your requests. The developer does not sell this data or use it for advertising.</li>
+</ul>
+<p><b>Where it is stored.</b> The database and photos are hosted by Neon, a provider chosen by the developer, in a data centre in Singapore. Data from users in Thailand and other countries is therefore transferred to Singapore. See <a href="https://neon.com/privacy-policy">Neon's privacy policy</a>.</p>
+<p>While you are signed in, the app keeps a copy of the organisation's jobs and photos on your device for viewing offline, and checks for new jobs from time to time to notify you. You can turn this off under My organisation. Signing out deletes the copy.</p>
+<p>If you record other people's names, phone numbers or photos, please let them know.</p>
+
+<h2>3. How long it is kept</h2>
+<div class="wrap"><table>
+<tr><th>Data</th><th>Period</th></tr>
+<tr><td>Accounts, jobs, equipment and history</td><td>Until the account, the item or the organisation is deleted</td></tr>
+<tr><td>Photos of closed or cancelled jobs</td><td>6 months after closing, then deleted automatically. Admins can choose 1–120 months or never. Pinned photos and equipment photos are not deleted automatically.</td></tr>
+<tr><td>Sign-ins</td><td>Expire after 90 days</td></tr>
+<tr><td>Deleted photo files</td><td>Unavailable in the app at once. The files are removed in the nightly clean-up, normally within 1–2 days.</td></tr>
+<tr><td>Database history used for recovery</td><td>6 hours after deletion</td></tr>
+<tr><td>Photo transfer and system logs, with IP address, time and random file names but not the photos</td><td>30 days</td></tr>
+</table></div>
+
+<h2>4. Files you share or export</h2>
+<p>PDF job sheets, CSV files, photo ZIP files and backups go only where you send or save them. They may contain names, phone numbers and photos, are <b>not encrypted</b>, and are not removed with the app or your account.</p>
+
+<h2>5. Advertising (Google AdMob)</h2>
 <p>The app shows ads on its main screens and sometimes a full-screen ad when you open the dashboard. Ad content is limited to the G rating. Google collects and may share the following for advertising, analytics and fraud prevention:</p>
 <ul><li>IP address, which can be used to estimate a general location</li><li>Advertising ID and other device identifiers</li><li>Interactions with the app and ads</li><li>Diagnostic data such as crash logs</li></ul>
-<p>The app does not send your jobs, photos, names or phone numbers to AdMob. You can reset or delete the advertising ID in Android settings. Where the law requires it, the app asks for consent before showing ads, and you can change your choice in Settings. More: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
-<h2>4. Permissions</h2>
-<ul><li><b>Notifications</b>: reminders for due jobs and maintenance, when you turn them on</li><li><b>Run at startup</b>: keeps reminders and plans working after a restart</li><li><b>Internet and advertising ID</b>: load the ads in section 3</li></ul>
+<p>The app does not send your account, jobs, photos, names or phone numbers to AdMob. You can reset or delete the advertising ID in Android settings. Where the law requires it, the app asks for consent before showing ads, and you can change your choice in Settings. More: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+
+<h2>6. Permissions</h2>
+<ul><li><b>Notifications</b>: due jobs, maintenance plans and your organisation's jobs, when you turn them on</li><li><b>Run at startup</b>: keeps reminders working after a restart</li><li><b>Internet</b>: sends and receives your organisation's jobs, and loads ads</li><li><b>Advertising ID</b>: used for the ads in section 5</li></ul>
 <p>The app does not request camera, location or full photo library access. Photos are taken with your device's camera app, and FixWise receives only the photos you take or choose.</p>
-<h2>5. Security and deletion</h2>
-<ul><li>Data is kept in the app's private storage, which Android prevents other apps from reading. We recommend a screen lock.</li><li>Delete a job on its page, or everything in Settings → Delete all data. Uninstalling the app also deletes the data on the device.</li><li>The developer has no copy and cannot recover deleted data. Exported files must be deleted by you.</li><li>Data collected by Google under section 3 is handled under Google's policies.</li></ul>
-<h2>6. Who can use the app</h2>
+
+<h2>7. Security</h2>
+<ul><li>Data sent to and from the online service is encrypted with HTTPS.</li><li>Every request is checked against your role, and the database keeps each organisation's data separate.</li><li>Photos open only through links that expire after 15 minutes.</li><li>Data on the device is kept in the app's private storage. We recommend a screen lock.</li></ul>
+
+<h2>8. Your choices and deletion</h2>
+<ul>
+<li><b>Data on your device</b>: delete a job on its page, or everything in Settings → Delete all data. Uninstalling the app also deletes it.</li>
+<li><b>Your account</b>: delete it in the app, or ask on the web if you no longer have the app. The steps, and what is and is not deleted, are on the <a href="delete-account.html#en">account deletion page</a>.</li>
+<li><b>Data in an organisation's jobs</b>: to see, correct or delete it, contact the organisation's admin first, because the organisation decides what to record and keep. If you cannot reach them, email the developer.</li>
+<li><b>Data collected by Google</b> under section 5 is handled under Google's policies.</li>
+</ul>
+
+<h2>9. Who can use the app</h2>
 <p>The app is for people aged 18 and over and is not designed for children.</p>
-<h2>7. Changes and contact</h2>
+<h2>10. Changes and contact</h2>
 <p>Changes are posted on this page with a new effective date. Questions: Suchat Klamphimai · suchat.msit04@gmail.com</p>
 </div>
 </main>
